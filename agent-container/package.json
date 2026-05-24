@@ -7,7 +7,7 @@
     "start": "node agent-server.js"
   },
   "dependencies": {
-    "ws": "^8.18.0",
+    "ws": "^8.20.1",
     "node-pty": "^1.0.0"
   },
   "engines": {
